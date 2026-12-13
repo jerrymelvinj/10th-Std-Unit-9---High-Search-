@@ -40,11 +40,9 @@ export const LyricCard: React.FC<{
         width: 1720,
         padding: "30px 48px 28px",
         borderRadius: 32,
-        background: "linear-gradient(180deg, rgba(10,16,12,0.72), rgba(6,10,8,0.82))",
+        background: "linear-gradient(180deg, rgba(10,16,12,0.8), rgba(6,10,8,0.88))",
         border: "1.5px solid rgba(255,209,102,0.35)",
         boxShadow: "0 24px 70px rgba(0,0,0,0.55), inset 0 1px 0 rgba(255,255,255,0.08)",
-        backdropFilter: "blur(18px)",
-        WebkitBackdropFilter: "blur(18px)",
         opacity,
         textAlign: "center",
       }}

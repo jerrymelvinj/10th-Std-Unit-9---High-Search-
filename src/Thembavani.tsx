@@ -155,7 +155,6 @@ export const Thembavani: React.FC = () => {
               borderRadius: 16,
               background: "rgba(8,12,10,0.55)",
               border: "1px solid rgba(255,209,102,0.3)",
-              backdropFilter: "blur(10px)",
               display: "flex",
               alignItems: "baseline",
               gap: 14,
