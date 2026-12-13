@@ -1,0 +1,24 @@
+{
+  "name": "thembavani-lyric-video",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tamil lyric video for the 10th Std Samacheer Kalvi memory poem Thembavani (Veeramamunivar)",
+  "scripts": {
+    "dev": "remotion studio",
+    "render": "remotion render Thembavani out/thembavani.mp4",
+    "still": "remotion still Thembavani out/still.png --frame=300",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.549",
+    "@remotion/google-fonts": "4.0.549",
+    "@remotion/layout-utils": "^4.0.549",
+    "react": "19.1.0",
+    "react-dom": "19.1.0",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "19.1.8",
+    "typescript": "5.8.3"
+  }
+}
